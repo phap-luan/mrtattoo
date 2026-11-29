@@ -191,5 +191,13 @@ const knowledgeData = [
     "time": "November 26, 2026",
     "date": "2026-11-26",
     "desc": "Realistic tattooing is one of the most detailed and challenging styles in modern tattoo art. Unlike traditional tattoos that rely on bold outlines and simplified shapes, realistic tattoos focus on creating depth, dimension, texture, and lifelike details on the skin."
+  },
+  {
+    "title": "Tattoo Prices in Hanoi – Affordable Tattoos in Hanoi Old Quarter",
+    "slug": "knowledge/tattoo-prices-in-hanoi-affordable-tattoos-in-hanoi-old-quarter/",
+    "thumb": "images/blog-images/tattoo-prices.webp",
+    "time": "November 29, 2026",
+    "date": "2026-11-29",
+    "desc": "Are you looking for an affordable tattoo studio in Hanoi Old Quarter? Wondering how much a tattoo costs in Hanoi and where to find an experienced tattoo artist without paying too much?"
   }
 ];
