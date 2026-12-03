@@ -55,5 +55,13 @@ const meaningsData = [
     "time": "November 15, 2026",
     "date": "2026-11-15",
     "desc": "Looking for a unique Vietnamese Conical Hat Tattoo in Hanoi? Discover the timeless beauty of the traditional Vietnamese Non La at MR.TATTOO, a professional tattoo studio located in the heart of Hanoi Old Quarter."
+  },
+  {
+    "title": "Lac Bird Tattoo Meaning: The Sacred Bird of Vietnam's Ancient Dong Son Heritage",
+    "slug": "tattoo-meanings/lac-bird-tattoo-meaning-the-sacred-bird-of-vietnams-ancient-dong-son-heritage/",
+    "thumb": "images/blog-images/lac-bird-tattoo.webp",
+    "time": "December 2, 2026",
+    "date": "2026-12-02",
+    "desc": "Discover the meaning of the Lac bird tattoo, the legendary Vietnamese symbol from the Dong Son bronze drums: origin, freedom and ancestry. Custom designs at Mr Tattoo Hanoi Studio."
   }
 ];
