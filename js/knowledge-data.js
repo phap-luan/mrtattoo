@@ -199,5 +199,13 @@ const knowledgeData = [
     "time": "November 29, 2026",
     "date": "2026-11-29",
     "desc": "Are you looking for an affordable tattoo studio in Hanoi Old Quarter? Wondering how much a tattoo costs in Hanoi and where to find an experienced tattoo artist without paying too much?"
+  },
+  {
+    "title": "Tattoo Ink Explained: Pigments, Safety Standards, and How to Choose Quality Ink",
+    "slug": "knowledge/tattoo-ink-explained-pigments-safety-standards-and-how-to-choose-quality-ink/",
+    "thumb": "images/blog-images/tattoo-ink.webp",
+    "time": "December 4, 2026",
+    "date": "2026-12-04",
+    "desc": "Learn what tattoo ink is made of, how pigments and carriers work, what safety regulations apply, and how ink affects healing and longevity. Custom tattoo design at Mr Tattoo Hanoi Studio in Hanoi's Old Quarter."
   }
 ];
