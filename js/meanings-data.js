@@ -63,5 +63,13 @@ const meaningsData = [
     "time": "December 2, 2026",
     "date": "2026-12-02",
     "desc": "Discover the meaning of the Lac bird tattoo, the legendary Vietnamese symbol from the Dong Son bronze drums: origin, freedom and ancestry. Custom designs at Mr Tattoo Hanoi Studio."
+  },
+  {
+    "title": "Vietnamese Lotus Tattoo Meaning: Purity, Resilience and the Quiet Bloom of the Soul",
+    "slug": "tattoo-meanings/vietnamese-lotus-tattoo-meaning-purity-resilience-and-the-quiet-bloom-of-the-soul/",
+    "thumb": "images/blog-images/vietnam-lotus-tattoo.webp",
+    "time": "December 9, 2026",
+    "date": "2026-12-09",
+    "desc": "Discover the meaning of the Vietnamese lotus tattoo: purity, resilience, enlightenment and renewal. Explore placements, styles and custom designs at Mr Tattoo Hanoi Studio."
   }
 ];
