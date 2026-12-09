@@ -207,5 +207,21 @@ const knowledgeData = [
     "time": "December 4, 2026",
     "date": "2026-12-04",
     "desc": "Learn what tattoo ink is made of, how pigments and carriers work, what safety regulations apply, and how ink affects healing and longevity. Custom tattoo design at Mr Tattoo Hanoi Studio in Hanoi's Old Quarter."
+  },
+  {
+    "title": "Looking for an Affordable Tattoo Shop Near Your Hotel in Hanoi?",
+    "slug": "knowledge/looking-for-an-affordable-tattoo-shop-near-your-hotel-in-hanoi/",
+    "thumb": "images/blog-images/tattoo-near-my-hotel.webp",
+    "time": "December 9, 2026",
+    "date": "2026-12-09",
+    "desc": "Are you visiting Hanoi, Vietnam, and looking for a reliable tattoo shop near your hotel? Whether you want a small tattoo as a special souvenir of your trip or a custom tattoo designed around your own ideas, finding a professional tattoo studio with reasonable and transparent prices is important."
+  },
+  {
+    "title": "Tattoo in Hanoi, Vietnam – Professional Tattoo Studio in Hanoi Old Quarter",
+    "slug": "knowledge/tattoo-in-hanoi-vietnam-professional-tattoo-studio-in-hanoi-old-quarter/",
+    "thumb": "images/blog-images/pro-tattoo-studio-in-hanoi.webp",
+    "time": "December 9, 2026",
+    "date": "2026-12-09",
+    "desc": "Are you looking for a professional tattoo studio in Hanoi, Vietnam? Whether you're visiting Vietnam on holiday, backpacking across Southeast Asia, or living in Hanoi, getting a tattoo is a meaningful way to capture your journey."
   }
 ];
