@@ -17,6 +17,6 @@ const GALLERY_CONFIG = [
     folder: "our-clients", 
     category: "Our Clients", 
     prefix: "tattoo-client_", 
-    total: 129  // <-- Khi thêm ảnh mới, bạn chỉ cần đổi số 150 thành 151, 152... ở đây!
+    total: 248  // <-- Khi thêm ảnh mới, bạn chỉ cần đổi số 150 thành 151, 152... ở đây!
   }
 ];
