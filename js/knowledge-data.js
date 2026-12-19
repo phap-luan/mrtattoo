@@ -223,5 +223,13 @@ const knowledgeData = [
     "time": "December 9, 2026",
     "date": "2026-12-09",
     "desc": "Are you looking for a professional tattoo studio in Hanoi, Vietnam? Whether you're visiting Vietnam on holiday, backpacking across Southeast Asia, or living in Hanoi, getting a tattoo is a meaningful way to capture your journey."
+  },
+  {
+    "title": "Tattoo Near My Hotel in Hanoi – Discover Mr.Tattoo in the Heart of the Old Quarter",
+    "slug": "knowledge/tattoo-near-my-hotel-in-hanoi-discover-mrtattoo-in-the-heart-of-the-old-quarter/",
+    "thumb": "images/blog-images/tattoo-near-my-hotel2.webp",
+    "time": "December 19, 2026",
+    "date": "2026-12-19",
+    "desc": "Are you visiting Hanoi and looking for a tattoo near your hotel? Perhaps you want a professional tattoo studio with reasonable prices, convenient access and experienced artists without spending too much time travelling around the city."
   }
 ];
