@@ -231,5 +231,13 @@ const knowledgeData = [
     "time": "December 19, 2026",
     "date": "2026-12-19",
     "desc": "Are you visiting Hanoi and looking for a tattoo near your hotel? Perhaps you want a professional tattoo studio with reasonable prices, convenient access and experienced artists without spending too much time travelling around the city."
+  },
+  {
+    "title": "Best Tattoo Shop in Hanoi Old Quarter – Mr.Tattoo Hanoi",
+    "slug": "knowledge/best-tattoo-shop-in-hanoi-old-quarter-mrtattoo-hanoi/",
+    "thumb": "images/blog-images/best-tattoo-shop-in-hanoi.webp",
+    "time": "December 26, 2026",
+    "date": "2026-12-26",
+    "desc": "Looking for the best tattoo shop in Hanoi Old Quarter during your trip to Vietnam? Welcome to Mr.Tattoo Hanoi, a professional tattoo studio established in 2010, located at 106 Hang Buom Street, in the heart of Hanoi Old Quarter."
   }
 ];
